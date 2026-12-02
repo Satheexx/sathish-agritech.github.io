@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://satheexx.github.io/sathish-agritech.github.io/sitemap.xml
